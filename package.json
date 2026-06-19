@@ -1,0 +1,30 @@
+{
+  "name": "playwright-booking-automation",
+  "version": "1.0.0",
+  "description": "Playwright automation framework for Booking.com using Page Object Model",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:chrome": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:booking": "playwright test tests/bookingE2E.spec.js --headed",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen https://www.booking.com"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "booking",
+    "page-object-model",
+    "e2e-testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "dotenv": "^16.6.1"
+  }
+}
